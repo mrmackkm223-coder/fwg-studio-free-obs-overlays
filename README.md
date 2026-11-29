@@ -39,6 +39,8 @@ See [the complete setup steps](docs/OBS-setup.md) for fitting, source order, aud
 
 Upload `assets/about.png` where your streaming platform supports a custom channel-panel image. Use the platform’s accompanying text field for your introduction, schedule, or channel details. The PNG’s generic “About” heading does not need a channel name to work.
 
+Prefer blue on a dark background? The separate [free Cobalt sample on itch.io](https://forgeworldgaming.itch.io/cobalt-free-stream-sample) includes a static Starting Soon screen and a matching About panel.
+
 ## Prefer a scene with motion?
 
 Follow the [OBS walkthrough](https://forgeworldgaming.itch.io/gridline-free-stream-sample/devlog/1810496/from-a-static-starting-soon-screen-to-an-animated-one-in-obs) to add the free PNG as an Image source or a local animated HTML scene as a Browser Source.
