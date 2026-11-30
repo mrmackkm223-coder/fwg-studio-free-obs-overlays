@@ -43,6 +43,8 @@ Prefer blue on a dark background? The separate [free Cobalt sample on itch.io](h
 
 ## Prefer a scene with motion?
 
+After trying the blue sample, get the [Cobalt Animated OBS Overlay Pack](https://forgeworldgaming.itch.io/cobalt-animated-obs) for four customizable 1080p scenes, two webcam frames, and matching channel graphics. The pack is a one-time purchase.
+
 Follow the [OBS walkthrough](https://forgeworldgaming.itch.io/gridline-free-stream-sample/devlog/1810496/from-a-static-starting-soon-screen-to-an-animated-one-in-obs) to add the free PNG as an Image source or a local animated HTML scene as a Browser Source.
 
 The [Gridline Animated OBS Overlay Pack](https://forgeworldgaming.itch.io/gridline-animated-obs) includes customizable local HTML scenes with a one-time purchase on itch.io. The [Gridline membership on Gumroad](https://fwgworld.gumroad.com/l/gridline-obs-membership) costs **US$13 per month** and includes downloads and use during your paid period.
