@@ -53,6 +53,8 @@ Already bought the pack on itch.io? Use the [itch.io purchase recovery page](htt
 
 If you own the paid Gridline pack or have an active Gridline membership, [Mack can personalize four OBS scenes for your channel](https://contra.com/s/LsZvZbFR-personalize-four-1080p-obs-scenes-for-your-channel) for a separate one-time fee of **US$65**.
 
+Want a Starting Soon screen inspired by your dream gaming room? [Commission a custom screen from Mack on Fiverr](https://www.fiverr.com/s/p3lxD2y). The Signature Screen package includes one static 1080p PNG, a quick OBS setup guide and one revision. Send your channel name, colours, screen text and two or three details you’d like in the room.
+
 FWG Studio's hosted OBS themes use separate plans. This free sample is available without a purchase.
 
 ## Licence and original guidance
